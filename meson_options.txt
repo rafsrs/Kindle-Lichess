@@ -1,0 +1,2 @@
+option('gui', type: 'feature', value: 'auto', description: 'Build optional GTK2 launcher UI')
+option('kindle_root_dir', type: 'string', value: '', description: 'Optional mounted Kindle rootfs path')

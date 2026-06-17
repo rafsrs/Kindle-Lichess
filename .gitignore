@@ -1,0 +1,8 @@
+.omx/
+builddir/
+builddir_*/
+dist/
+.DS_Store
+*.o
+*.a
+*.dSYM/

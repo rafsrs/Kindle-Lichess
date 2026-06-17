@@ -1,0 +1,5 @@
+{
+  "items": [
+    { "name": "KindleLichess", "priority": 1, "action": "bin/start.sh" }
+  ]
+}
